@@ -1,0 +1,7 @@
+Django>=4.2,<5.0
+django-crispy-forms>=2.0
+crispy-bootstrap5>=0.6
+google-genai
+PyMuPDF>=1.22.0      # PDF extraction 
+pytest>=8.0          
+pytest-django>=4.5   

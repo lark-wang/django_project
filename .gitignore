@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+venv/
+env/
+project_env/
+
+# macOS
+.DS_Store
+
+# Django
+*.sqlite3
+db.sqlite3
+
+# Records
+records/
+
+# Byte-compiled / packages
+*.egg-info/
+*.egg
+*.wheel
+
+# Environment variables
+.env
