@@ -20,3 +20,4 @@ To test:
 
 python manage.py test main_app.tests --verbosity=2
 
+Note: This prototype project was created independently as part of a technical interview and contains no proprietary or confidential information/code. 
